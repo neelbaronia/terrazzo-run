@@ -32,3 +32,7 @@ Game controllers work too: sticks, A to jump, X or right trigger to use.
 - `Sources/Shaders.metal`: textures, clouds, ray tracing, denoising, upscaling. Compiled when the game launches.
 
 Tests, passed to `Terrazzo Run.app/Contents/MacOS/TerrazzoRun`: `--selftest` has a bot play every level and fails if any can't be finished; `--keytest` sends key events through the window; `--shot 7 4 out.png` saves a frame of level 7 after 4 seconds.
+
+## License
+
+[MIT](LICENSE)
